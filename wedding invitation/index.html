@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bleszyra & Jhonmark Wedding</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;600&family=Great+Vibes&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      :root {
+        --rust: #a0522d;
+        --beige: #d8cfc4;
+        --cream: #fdf5e6; /* Added Cream Color Variable */
+        --parchment: #f4ece1;
+        --sepia-dark: #4e3629;
+        --white: #ffffff;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Poppins", sans-serif;
+        background: var(--parchment);
+        color: var(--sepia-dark);
+        scroll-behavior: smooth;
+        line-height: 1.6;
+      }
+
+      section {
+        padding: 100px 20px;
+        text-align: center;
+      }
+
+      .divider {
+        width: 100px;
+        height: 2px;
+        background: var(--rust);
+        margin: 20px auto;
+        position: relative;
+      }
+
+      /* HERO SECTION */
+      .hero {
+        height: 100vh;
+        background:
+          linear-gradient(rgba(78, 54, 41, 0.5), rgba(78, 54, 41, 0.5)),
+          url("uplods/photo3.jpg") center/cover no-repeat;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.3);
+      }
+
+      .hero-content h1 {
+        font-size: clamp(3rem, 10vw, 5.5rem);
+        font-family: "Great Vibes", cursive;
+        margin: 10px 0;
+        color: var(--beige);
+      }
+
+      /* COUNTDOWN TIMER */
+      .countdown-container {
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+        margin-top: 40px;
+      }
+
+      .count-box {
+        background: rgba(255, 255, 255, 0.15);
+        backdrop-filter: blur(8px);
+        padding: 15px;
+        border-radius: 10px;
+        min-width: 80px;
+        border: 1px solid rgba(255, 255, 255, 0.3);
+      }
+
+      .count-box span {
+        display: block;
+        font-size: 1.8rem;
+        font-weight: bold;
+      }
+
+      /* PROGRAM SECTION */
+      .wedding-program {
+        background: #efe4d5;
+      }
+      .program-title {
+        font-family: "Great Vibes", cursive;
+        font-size: 4rem;
+      }
+
+      .timeline {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+        gap: 20px;
+        max-width: 1100px;
+        margin: 50px auto 0;
+      }
+
+      .timeline-item {
+        background: white;
+        padding: 30px 15px;
+        border-radius: 12px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        border-top: 4px solid var(--rust);
+      }
+
+      /* DRESS CODE SECTION */
+      .dress-code-title {
+        font-family: "Great Vibes", cursive;
+        font-size: 4rem;
+      }
+
+      .color-container {
+        display: flex;
+        justify-content: center;
+        gap: 20px; /* Reduced gap to fit 3 swatches better on mobile */
+        margin-bottom: 40px;
+        flex-wrap: wrap;
+      }
+
+      .swatch-group {
+        text-align: center;
+      }
+      .color-swatch {
+        width: 70px;
+        height: 70px;
+        border-radius: 50%;
+        border: 4px solid #fff;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        margin-bottom: 10px;
+      }
+
+      .attire-grid {
+        max-width: 800px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 25px;
+      }
+
+      .attire-card {
+        background: white;
+        padding: 30px;
+        border-radius: 15px;
+        text-align: left;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+      }
+
+      /* VENUE SECTION */
+      .venue-card {
+        max-width: 900px;
+        margin: 40px auto;
+        background: white;
+        border-radius: 20px;
+        overflow: hidden;
+        display: flex;
+        flex-wrap: wrap;
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+      }
+
+      .venue-img {
+        flex: 1.2;
+        min-width: 300px;
+        min-height: 350px;
+        background: #ddd url("uplods/photo7.jpg") center/cover no-repeat;
+      }
+
+      .venue-info {
+        flex: 1;
+        padding: 40px;
+        text-align: left;
+      }
+
+      .btn {
+        padding: 14px 30px;
+        background: var(--rust);
+        color: white;
+        border-radius: 50px;
+        text-decoration: none;
+        display: inline-block;
+        font-weight: 600;
+        transition: 0.3s;
+      }
+
+      footer {
+        padding: 60px 20px;
+        background: var(--sepia-dark);
+        color: var(--beige);
+      }
+
+      @media (max-width: 600px) {
+        .hero-content h1 {
+          font-size: 3.5rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="hero">
+      <div class="hero-content">
+        <p>The Wedding of</p>
+        <h1>Bleszyra & John mark</h1>
+        <p>December 28, 2026</p>
+
+        <div class="countdown-container" id="countdown">
+          <div class="count-box">
+            <span id="days">00</span><label>Days</label>
+          </div>
+          <div class="count-box">
+            <span id="hours">00</span><label>Hours</label>
+          </div>
+          <div class="count-box">
+            <span id="mins">00</span><label>Mins</label>
+          </div>
+          <div class="count-box">
+            <span id="secs">00</span><label>Secs</label>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section>
+      <h2
+        style="
+          font-family: &quot;Playfair Display&quot;;
+          font-weight: 400;
+          text-transform: uppercase;
+          letter-spacing: 2px;
+        "
+      >
+        Welcome
+      </h2>
+      <div class="divider"></div>
+      <p
+        style="
+          max-width: 600px;
+          margin: 20px auto;
+          color: #666;
+          font-style: italic;
+        "
+      >
+        "And now these three remain: faith, hope and love. But the greatest of
+        these is love."
+      </p>
+    </section>
+
+    <section class="wedding-program">
+      <h2 class="program-title">Wedding Program</h2>
+      <div class="divider"></div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <i class="fa-solid fa-clock"></i>
+          <h3>1:30 PM</h3>
+          <p>Assembly</p>
+        </div>
+        <div class="timeline-item">
+          <i class="fa-solid fa-church"></i>
+          <h3>2:00 PM</h3>
+          <p>Ceremony</p>
+        </div>
+        <div class="timeline-item">
+          <i class="fa-solid fa-camera"></i>
+          <h3>3:30 PM</h3>
+          <p>Photos</p>
+        </div>
+        <div class="timeline-item">
+          <i class="fa-solid fa-utensils"></i>
+          <h3>5:20 PM</h3>
+          <p>Dinner</p>
+        </div>
+        <div class="timeline-item">
+          <i class="fa-solid fa-glass-cheers"></i>
+          <h3>7:00 PM</h3>
+          <p>Closing Prayer</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- UPDATED DRESS CODE SECTION -->
+    <section id="dress-code">
+      <h2 class="dress-code-title">Dress Code</h2>
+      <div class="divider"></div>
+      <p style="color: #555; margin-bottom: 30px">
+        We kindly request our guests to join us in our color palette.
+      </p>
+
+      <div class="color-container">
+        <div class="swatch-group">
+          <div class="color-swatch" style="background-color: var(--rust)"></div>
+          <p style="font-weight: 600; font-size: 0.8rem">RUST</p>
+        </div>
+        <div class="swatch-group">
+          <div
+            class="color-swatch"
+            style="background-color: var(--beige)"
+          ></div>
+          <p style="font-weight: 600; font-size: 0.8rem">BEIGE</p>
+        </div>
+        <!-- Added Cream Swatch -->
+        <div class="swatch-group">
+          <div
+            class="color-swatch"
+            style="background-color: var(--cream)"
+          ></div>
+          <p style="font-weight: 600; font-size: 0.8rem">CREAM</p>
+        </div>
+      </div>
+
+      <div class="attire-grid">
+        <div class="attire-card" style="border-left: 5px solid var(--rust)">
+          <h4
+            style="
+              font-family: &quot;Playfair Display&quot;, serif;
+              color: var(--rust);
+              margin-bottom: 10px;
+            "
+          >
+            Principal Sponsors
+          </h4>
+          <p style="font-size: 0.9rem">
+            <strong>Gents:</strong> Barong & Slacks<br />
+            <strong>Ladies:</strong> Beige or Cream Gown
+          </p>
+        </div>
+        <div class="attire-card" style="border-left: 5px solid var(--beige)">
+          <h4
+            style="
+              font-family: &quot;Playfair Display&quot;, serif;
+              color: var(--sepia-dark);
+              margin-bottom: 10px;
+            "
+          >
+            Other Guests
+          </h4>
+          <p style="font-size: 0.9rem">
+            <strong>Attire:</strong> Semi-Formal in Rust, Beige, or Cream.<br />
+            Please avoid wearing solid White.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section style="background: #efe4d5">
+      <h2 class="dress-code-title">The Venue</h2>
+      <div class="venue-card">
+        <div class="venue-img"></div>
+        <div class="venue-info">
+          <h3
+            style="
+              font-family: &quot;Playfair Display&quot;, serif;
+              font-size: 1.8rem;
+              margin-bottom: 10px;
+            "
+          >
+            Pavilion Events Place
+          </h3>
+          <p style="color: var(--rust); font-weight: 600; margin-bottom: 20px">
+            Bayawan City, Negros Oriental
+          </p>
+          <a href="#" class="btn">Open Maps</a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p style="font-family: &quot;Great Vibes&quot;, cursive; font-size: 2rem">
+        Bleszyra & Jhonmark
+      </p>
+      <p style="margin-top: 10px; opacity: 0.6; font-size: 0.8rem">
+        #BleszyraJhonmark2026
+      </p>
+    </footer>
+
+    <script>
+      const weddingDate = new Date("Dec 28, 2026 15:30:00").getTime();
+      setInterval(function () {
+        const now = new Date().getTime();
+        const diff = weddingDate - now;
+        document.getElementById("days").innerText = Math.floor(
+          diff / (1000 * 60 * 60 * 24),
+        );
+        document.getElementById("hours").innerText = Math.floor(
+          (diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60),
+        );
+        document.getElementById("mins").innerText = Math.floor(
+          (diff % (1000 * 60 * 60)) / (1000 * 60),
+        );
+        document.getElementById("secs").innerText = Math.floor(
+          (diff % (1000 * 60)) / 1000,
+        );
+      }, 1000);
+    </script>
+  </body>
+</html>

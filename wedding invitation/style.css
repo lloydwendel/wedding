@@ -1,0 +1,46 @@
+body {
+  margin: 0;
+  font-family: "Arial", sans-serif;
+  text-align: center;
+  background: #fffaf5;
+}
+
+.hero {
+  height: 100vh;
+  background: url("photo1.jpg") no-repeat center/cover;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.hero h1 {
+  font-size: 50px;
+}
+
+.details,
+.map,
+.rsvp {
+  padding: 40px;
+}
+
+iframe {
+  width: 80%;
+  height: 300px;
+  border: none;
+}
+
+input,
+select,
+button {
+  padding: 10px;
+  margin: 10px;
+  width: 200px;
+}
+
+button {
+  background: #d4a373;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
